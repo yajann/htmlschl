@@ -1,0 +1,12 @@
+<html>
+<head>
+<title>Yajan&co.</title>
+</head>
+<body style="background-color:FCD8CD;">
+<h1 style="color:A1BC98; text-align: center;" >YAJAN & CO.</h1>
+<p> <b>Hi! I am yajan.</b> I am just a 16 y/o highschool student. I have had big ambitions and dreams and lots of things to do in my life. I may be lacking right now but I am definitely gonna do a lot of good and kind of big things throughout my lie</p>
+<p style="color:777C6D;"> This is my first coded website although its nothing but i am and gonna learn and hopefully be a lot better. This just uses html and the style attribute in order to give color to the text</p>
+<a href="https://www.youtube.com/@YajannRijal" style="color:black;"><b> This is my Youtube channel :)</b></a>
+<p style="color:A1BC98;"> <b>Bye!</b></p>
+</body>
+</html>
